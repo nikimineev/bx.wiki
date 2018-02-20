@@ -1,1 +1,1 @@
-123
+[Syntax highlighting in markdown](https://support.codebasehq.com/articles/tips-tricks/syntax-highlighting-in-markdown)
