@@ -1,11 +1,12 @@
 В файле template.php пишем:
 
-    <script>
-	BX.message({
-		TEMPLATE_PATH: '<? echo $this->GetFolder(); ?>'
-	});
-    </script>
-
+```js  
+BX.message({
+   TEMPLATE_PATH: '<? echo $this->GetFolder(); ?>'
+});
+```
 И в файле script.js получаем этот путь:
 
-     BX.message('TEMPLATE_PATH');
+```js    
+BX.message('TEMPLATE_PATH');
+```
