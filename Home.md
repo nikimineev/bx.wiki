@@ -20,4 +20,4 @@
 ***
 
 ### Настройки оптимизации Веб-Сервера
-* [.htaccess](https://github.com/nikimineev/bx/wiki/.htaccess)
+* [Самый чёткий .htaccess](https://github.com/nikimineev/bx/wiki/.htaccess)
