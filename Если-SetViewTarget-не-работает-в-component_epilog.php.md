@@ -1,8 +1,10 @@
 Конструкция: 
 
-     <?$this->SetViewTarget("catalog_position");?>
-            <!-- каталог (bitrix:catalog) --> //   данный код будет перемещен в контейнер "catalog_position"
-    <?$this->EndViewTarget();?>
+```php
+<? $this->SetViewTarget("catalog_position"); ?>
+      <!-- каталог (bitrix:catalog) --> //   данный код будет перемещен в контейнер "catalog_position"
+<? $this->EndViewTarget(); ?>
+```
 
 используется, если нам нужно вывести какой-то блок выше относительно заданного кода. В данном случае $this - это объект класса CBitrixComponentTemplate. 
 
