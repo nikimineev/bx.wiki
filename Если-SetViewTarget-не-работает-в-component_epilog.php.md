@@ -16,4 +16,4 @@
 <? $this->__template->EndViewTarget(); ?> 
 ```
 
-$this->__template - в данном случае и есть наш объект класса CBitrixComponentTemplate
+`$this->__template` - в данном случае и есть наш объект класса CBitrixComponentTemplate
