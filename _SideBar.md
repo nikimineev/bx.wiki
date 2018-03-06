@@ -1,3 +1,3 @@
-[Syntax highlighting in markdown](https://support.codebasehq.com/articles/tips-tricks/syntax-highlighting-in-markdown)
+1. [Syntax highlighting in markdown](https://support.codebasehq.com/articles/tips-tricks/syntax-highlighting-in-markdown)
 
-[Json Parser Online](http://json.parser.online.fr/)
+1. [Json Parser Online](http://json.parser.online.fr/)
