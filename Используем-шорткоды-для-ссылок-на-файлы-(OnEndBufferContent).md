@@ -12,38 +12,39 @@ Loader::includeModule('iblock');
 EventManager::getInstance()->addEventHandler('main', 'OnEndBufferContent','substitutionFileLinks');
 
 function substitutionFileLinks(&$buffer)
-{
-
-	$IBLOCK_ID = 144;
-	$pattern = '/\#FILE\_LINK\_([0-9]+)\#/';
-	preg_match_all($pattern, $buffer, $matches);
-
-	$fileArr = (isset($matches[1]) && !empty($matches[1])) ? $matches[1] : false;
-
-	if (is_array($fileArr))
+{	
+	global $APPLICATION;
+	
+	if (strpos( $APPLICATION->GetCurDir() , '/bitrix/admin/' ) === false)
 	{
-		$replaceArr = array();
+		$IBLOCK_ID = 144;
+		$pattern = '/\#FILE\_LINK\_([0-9]+)\#/';
+		preg_match_all($pattern, $buffer, $matches);
 
-		$q = CIBlockElement::GetList(
-			array(),
-			array('IBLOCK_ID' => $IBLOCK_ID, 'ID'=> $fileArr, 'ACTIVE'=>'Y'),
-			false,
-			false,
-			array('ID', 'PROPERTY_FILE')
-		);
+		$fileArr = (isset($matches[1]) && !empty($matches[1])) ? $matches[1] : false;
 
-		while ($f = $q->getNext())
+		if (is_array($fileArr))
 		{
-			if ($f['PROPERTY_FILE_VALUE']){
-				$replaceArr['#FILE_LINK_'. $f['ID'] .'#'] = CFile::GetPath($f['PROPERTY_FILE_VALUE']);
+			$replaceArr = array();
+
+			$q = CIBlockElement::GetList(
+				array(),
+				array('IBLOCK_ID' => $IBLOCK_ID, 'ID'=> $fileArr, 'ACTIVE'=>'Y'),
+				false,
+				false,
+				array('ID', 'PROPERTY_FILE')
+			);
+
+			while ($f = $q->getNext())
+			{
+				if ($f['PROPERTY_FILE_VALUE'])
+					$replaceArr['#FILE_LINK_'. $f['ID'] .'#'] = CFile::GetPath($f['PROPERTY_FILE_VALUE']);
 			}
-		}
 
-		if (count($replaceArr))
-		{
-			$buffer = str_replace(array_keys($replaceArr), array_values($replaceArr), $buffer);
+			if (count($replaceArr))
+				$buffer = str_replace(array_keys($replaceArr), array_values($replaceArr), $buffer);
 		}
-	}
+	}		
 }
 ```
 
