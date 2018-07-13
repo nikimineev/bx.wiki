@@ -46,7 +46,7 @@
 ***
 
 ### Магазин
-[Шаблоны "Печать заказа"](https://github.com/nikimineev/bx/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD%D1%8B-%22%D0%9F%D0%B5%D1%87%D0%B0%D1%82%D1%8C-%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%22)
+* [Шаблоны "Печать заказа"](https://github.com/nikimineev/bx/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD%D1%8B-%22%D0%9F%D0%B5%D1%87%D0%B0%D1%82%D1%8C-%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%22)
 
 ***
 
