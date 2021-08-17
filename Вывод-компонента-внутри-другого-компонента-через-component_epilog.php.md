@@ -35,7 +35,7 @@ ob_get_clean();
 // callback function
 $replacer = function ($matches) use ($APPLICATION) {
   ob_start();
-  // тут вставляем разменту, вызовы компонентов и т.д.
+  // тут вставляем разметку, вызовы компонентов и т.д.
     
   return ob_get_clean();
 };
